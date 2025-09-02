@@ -1,0 +1,58 @@
+body{
+    background-color: rgb(3, 3, 99);
+    color: aliceblue;
+    text-align: center;
+    font-weight: 400;
+}
+header{
+    background-color: rgb(1, 69, 255);
+    border-radius: 30px;
+    padding: 1px 20px ;
+}
+#intro{
+       background-color: rgb(1, 69, 255);
+    border-radius: 30px;
+    padding: 1px 20px ; 
+    margin-top: 10px;
+}
+#work{
+           background-color: rgb(1, 60, 255);
+    border-radius: 30px;
+    padding: 1px 20px ; 
+    margin-top: 10px;
+}
+ #story{
+       background-color: rgba(1, 111, 255, 0.534);
+    border-radius: 30px;
+    padding: 1px 20px ; 
+    margin-top: 10px;
+
+}
+h1 h2 h3{
+    font-weight: 700;
+}
+h1:hover{
+    color: rgb(255, 187, 0);
+}
+h2:hover{
+    color: rgb(255, 187, 0);
+}
+h3:hover{
+    color: rgb(255, 187, 0);
+}
+a{
+    color: rgb(251, 255, 3);
+}
+a:hover{
+    color:rgb(250, 2, 2) ;
+}
+footer{
+       background-color: rgb(1, 90, 255);
+    border-radius: 50px;
+    padding: 1px 20px ; 
+    margin:10px  10px; 
+    font-size: large; 
+}
+footer:hover{
+  color: rgb(255, 187, 0);  
+}
